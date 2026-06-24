@@ -1,0 +1,10 @@
+{
+  "heroImage": "/generated/hero.png",
+  "dashboardImage": "/generated/dashboard-preview.png",
+  "ogImage": "/generated/og-image.png",
+  "imagePrompts": {
+    "heroImagePrompt": "Premium dark SaaS hero illustration for QuickBistro, deep navy background, violet and blue gradient, modern professional B2B software interface",
+    "dashboardImagePrompt": "Clean modern SaaS dashboard UI for QuickBistro, dark theme, charts, status indicators, violet blue accents",
+    "ogImagePrompt": "Premium SaaS landing page visual, dark navy background, violet blue gradient, QuickBistro"
+  }
+}

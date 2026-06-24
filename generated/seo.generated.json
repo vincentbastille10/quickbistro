@@ -1,0 +1,9 @@
+{
+  "title": "QuickBistro — Page web interactive permettant aux personnes seules de déco",
+  "description": "Page web interactive permettant aux personnes seules de découvrir et de réserver des repas dans des restaurants locaux proposant des menus du jour abo…",
+  "keywords": ["QuickBistro"],
+  "canonicalUrl": "http://localhost:3000",
+  "ogTitle": "QuickBistro",
+  "ogDescription": "Page web interactive permettant aux personnes seules de découvrir et de réserver des repas dans des restaurants locaux proposant des menus du jour abo…",
+  "ogImage": "/generated/og-image.png"
+}

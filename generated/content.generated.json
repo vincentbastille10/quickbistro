@@ -1,0 +1,58 @@
+{
+  "appName": "QuickBistro",
+  "tagline": "Page web interactive permettant aux personnes seules de découvrir et de réserver des repas dans des restaurants locaux proposant des menus du jour abordables et sans stock. L'application est conçue pour le marché français et un budget limité.",
+  "heroBadge": "Nouveau · Disponible maintenant",
+  "heroTitle": "QuickBistro",
+  "heroHighlightedWords": [],
+  "heroSubtitle": "Page web interactive permettant aux personnes seules de découvrir et de réserver des repas dans des restaurants locaux proposant des menus du jour abordables et sans stock. L'application est conçue pour le marché français et un budget limité.",
+  "primaryCTA": "Commencer",
+  "secondaryCTA": "En savoir plus",
+  "stats": [
+    { "value": "1200+", "label": "utilisateurs actifs" },
+    { "value": "4.9★", "label": "note moyenne" },
+    { "value": "99%", "label": "satisfaction" }
+  ],
+  "featuresTitle": "Tout ce qu'il vous faut, au même endroit",
+  "featuresSubtitle": "Une solution conçue pour vous faire gagner du temps.",
+  "features": [
+    { "title": "Installation rapide", "description": "Démarrez en quelques minutes, sans configuration complexe.", "icon": "zap" },
+    { "title": "Fiable au quotidien", "description": "Une base solide, conçue pour durer et évoluer avec vous.", "icon": "shield" },
+    { "title": "Pensé pour vous", "description": "Une expérience épurée, centrée sur l'essentiel.", "icon": "sparkles" },
+    { "title": "Suivi en temps réel", "description": "Gardez une visibilité claire sur vos résultats.", "icon": "chart" }
+  ],
+  "problemTitle": "Vous perdez du temps avec les mauvais outils",
+  "problemText": "Des heures perdues chaque semaine sur des tâches répétitives.",
+  "solutionTitle": "QuickBistro travaille pour vous",
+  "solutionText": "Une solution dédiée, prête en quelques minutes, qui automatise l'essentiel pour vous concentrer sur votre activité.",
+  "pricingTitle": "Une tarification simple et transparente",
+  "pricingSubtitle": "Commencez maintenant, sans engagement.",
+  "pricingPlans": [
+    {
+      "name": "Starter",
+      "price": "29 € / mois",
+      "period": "",
+      "description": "Pour démarrer rapidement.",
+      "features": ["Installation instantanée", "Fonctionnalités essentielles", "Support par e-mail"],
+      "cta": "Commencer"
+    },
+    {
+      "name": "Pro",
+      "price": "99 €",
+      "period": "/mois",
+      "description": "Pour aller plus loin.",
+      "features": ["Tout le plan Starter", "Fonctionnalités avancées", "Support prioritaire"],
+      "cta": "Commencer maintenant",
+      "highlighted": true
+    }
+  ],
+  "faqTitle": "Questions fréquentes",
+  "faq": [
+    { "question": "Comment commencer ?", "answer": "Créez votre compte et suivez les étapes guidées. Aucune compétence technique requise." },
+    { "question": "Puis-je annuler à tout moment ?", "answer": "Oui, sans engagement. Vous gardez le contrôle total de votre abonnement." },
+    { "question": "Mes données sont-elles sécurisées ?", "answer": "Vos données sont protégées et ne sont jamais partagées avec des tiers." }
+  ],
+  "finalCtaTitle": "Prêt à commencer ?",
+  "finalCtaText": "Rejoignez les professionnels qui utilisent déjà QuickBistro.",
+  "finalCtaButton": "Commencer maintenant",
+  "footerText": "© QuickBistro. Tous droits réservés."
+}

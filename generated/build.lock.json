@@ -1,0 +1,26 @@
+{
+  "designLocked": true,
+  "validatedAt": "2026-06-24T15:44:13Z",
+  "validatedTemplate": "premium_orange",
+  "validatedByUser": true,
+  "lockedFiles": [
+    "app/page.tsx",
+    "app/layout.tsx",
+    "components/",
+    "styles/",
+    "app/globals.css",
+    "tailwind.config.ts",
+    "theme.config.ts",
+    "next.config.js",
+    "package.json"
+  ],
+  "allowedGeneratedFiles": [
+    "generated/content.generated.json",
+    "generated/images.generated.json",
+    "generated/seo.generated.json",
+    "generated/stripe.generated.json",
+    "generated/shopify.generated.json",
+    "generated/app.meta.json",
+    "public/generated/"
+  ]
+}
